@@ -1,0 +1,6 @@
+{
+  "name": "FoodSnap",
+  "description": "Mobile-first AI food recognition app that identifies dishes, ingredients, and estimated nutrition from your food photos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
